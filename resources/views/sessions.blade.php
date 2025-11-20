@@ -147,7 +147,7 @@
 @push('scripts')
 <script>
 (function(){
-  const EX_RATE = 10000;   // Rp 10.000/stik/jam
+  const EX_RATE = 10000;   // Rp 10.000/stiks/jam
   const ARC_RATE = 15000;  // Rp 15.000/arcade/jam
   const KEY_TIMERS = 'fixplay.rental.timers';
 
